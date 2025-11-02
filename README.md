@@ -1,6 +1,6 @@
 # 👋 Hello there, I'm Nikos Doulfis
 
-I'm a passionate **web developer** and budding **game developer**. I love creating projects that are both **functional and fun**, and I enjoy learning new skills along the way.  
+I'm a passionate **web developer** with a growing focus on **game development**. I love creating projects that are both **functional and fun**, and I enjoy learning new skills along the way.  
 
 At the moment, I'm advancing through the **Zone01 program**, diving deep into **Go** and core computer science concepts while continuing to explore creative side projects.  
 
