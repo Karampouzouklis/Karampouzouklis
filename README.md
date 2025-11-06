@@ -43,11 +43,15 @@ At the moment, I'm advancing through the **Zone01 program**, diving deep into **
 
 ## 🚀 Skills & Technologies
 
-**Languages:** Go, C, PHP, JavaScript, C#  
-**Frameworks & Libraries:** Laravel, Vue.js  
-**Databases:** MySQL, MSSQL, Oracle  
-**Game Development:** Unity (2D & 3D)  
-**Tools & Design:** Git, VS Code, Photoshop, Blender  
+| Category | Highlights |
+|-----------|-------------|
+| 🧠 **Programming** | Go · PHP · JavaScript · C# · HTML/CSS |
+| ⚙️ **Frameworks** | Laravel · Vue.js |
+| 🗄️ **Databases** | MySQL · MSSQL · Oracle |
+| 💻 **Systems / DevOps** | Windows · Linux · SSH · VM · Deployment |
+| 🎮 **Game Dev** | Unity (2D & 3D) · Gameplay Logic · UI/UX |
+| 🎨 **Design Tools** | Photoshop · Blender · Premiere · After Effects |
+| 🎵 **Music & Sound** | Bouzouki · Guitar · Piano · Composition |
 
 ---
 
